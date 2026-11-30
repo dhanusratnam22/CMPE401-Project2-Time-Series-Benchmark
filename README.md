@@ -176,11 +176,11 @@ The two results therefore cannot be directly compared using the same numerical m
 
 ### Which model did you find easier to understand and why?
 
-I found the LSTM model easier to understand. Its structure was more straightforward because the sequence passes through one LSTM layer and then a Dense output layer to generate the temperature prediction. The Transformer required me to understand more components, including multi-head attention, multiple Transformer blocks, residual connections, layer normalization, and dropout. After working through the Transformer experiments, I understood its structure better, but the LSTM was easier for me to follow initially.
+I found the LSTM model easier to understand. Its structure was more straightforward because the sequence passes through one LSTM layer and then a Dense output layer to generate the temperature prediction. The transformer required me to understand more components, including multi-head attention, multiple transformer blocks, residual connections, layer normalization, and dropout. After working through the transformer experiments, I understood its structure better, but the LSTM was easier for me to follow initially.
 
 ### What improvement did you try, and what did you learn from it?
 
-I tested three changes to the Transformer: increasing the number of attention heads, increasing the number of Transformer blocks, and reducing dropout. The most successful change for accuracy was increasing the number of Transformer blocks from 4 to 6, which improved test accuracy from 85.61% to 86.52%.
+I tested three changes to the transformer: increasing the number of attention heads, increasing the number of Transformer blocks, and reducing dropout. The most successful change for accuracy was increasing the number of transformer blocks from 4 to 6, which improved test accuracy from 85.61% to 86.52%.
 
 I also learned that making a model larger does not automatically make it better. Increasing the number of attention heads from 4 to 8 actually reduced accuracy to 84.24%. Reducing dropout to 0.15 produced a smaller accuracy improvement but achieved the lowest test loss. These experiments showed me why it is useful to change one setting at a time and compare the results instead of assuming that a more complex model will perform better.
 
